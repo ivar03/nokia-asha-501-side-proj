@@ -1,0 +1,7 @@
+MIDlet-1: Spotify Player,,SpotifyStreamer
+MIDlet-Name: Spotify Player
+MIDlet-Vendor: solvorlabs
+MIDlet-Version: 1.0.0
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Permissions: javax.microedition.io.Connector.http,javax.microedition.io.Connector.socket

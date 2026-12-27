@@ -1,0 +1,25 @@
+# go-librespot config for the Nokia Asha streaming bridge
+device_name: Nokia Asha
+# Device-authorization login: go-librespot prints a code; enter it at
+# spotify.com/pair from any device (even on mobile data). No LAN discovery needed.
+zeroconf_enabled: false
+credentials:
+  type: device_auth
+
+# Output decoded PCM to a FIFO; ffmpeg reads it and makes the MP3 stream.
+audio_backend: pipe
+audio_output_pipe: /home/solvor/nokia-spotify/audio.fifo
+audio_output_pipe_format: s16le
+audio_output_pipe_wait_for_reader: true
+
+# REST API + WebSocket for control/search (the phone app will call this).
+server:
+  enabled: true
+  address: 0.0.0.0
+  port: 3678
+  allow_origin: '*'
+
+# Track names / next-track / browsable context, so the phone can show a song list.
+metadata:
+  enabled: true
+  context_sweep: false

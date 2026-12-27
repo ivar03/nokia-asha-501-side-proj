@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-12-10T11:18:30.180627+00:00",
+  "files": {
+    "identity.bin": {
+      "bytes": 81,
+      "sha256": "79a582a7b7a0c3b2e011995ab56721c82b4dfbe69248f10bc3b42a2000e38e5b"
+    },
+    "hwconf.bin": {
+      "bytes": 104,
+      "sha256": "a16aeeafd077ddce13f61cb68a996aa6e22011aa8baf12ff3310424ddd6cef0a"
+    },
+    "algorithm-mode.bin": {
+      "bytes": 4,
+      "sha256": "b40711a88c7039756fb8a73827eabe2c0fe5a0346ca7e0a104adc0fc764f528d"
+    },
+    "algorithm-ack.bin": {
+      "bytes": 4,
+      "sha256": "b40711a88c7039756fb8a73827eabe2c0fe5a0346ca7e0a104adc0fc764f528d"
+    },
+    "npc-response.bin": {
+      "bytes": 30604,
+      "sha256": "52b50c61b039795e3db5b4ebeab779cfca01164cd7d95e07dc6eb865ae01babc"
+    },
+    "setup-0.bin": {
+      "bytes": 4,
+      "sha256": "b3984a7c88453de9518bfb354941417bc5526284367787ebf7ffe9eb222931c6"
+    },
+    "setup-1.bin": {
+      "bytes": 4,
+      "sha256": "b3984a7c88453de9518bfb354941417bc5526284367787ebf7ffe9eb222931c6"
+    },
+    "setup-2.bin": {
+      "bytes": 34,
+      "sha256": "b6f96ed866ff50ed2c7db58f208104f68fbc38d97f2e6e1a72e63265f5c0e3fa"
+    },
+    "setup-3.bin": {
+      "bytes": 4,
+      "sha256": "588f45d1004dc6b2ab6e029bcfea0440db9ed187ac014067e428fe514b4d5895"
+    }
+  },
+  "base_info": {
+    "product_code": "not present",
+    "imei1": "357898052449028",
+    "imei2": "357898052449036",
+    "imei1_luhn": true,
+    "imei2_luhn": true,
+    "bt_id": "3F:5A:AC:15:CC:2C",
+    "wlan_id": "6F:B1:B1:15:CC:2C",
+    "identifier_hex": "27d967d78031ca6e498a2c098aec25d09ead17",
+    "papub_hex": "7e4aa99553db48a5f2dd39e02fa1b862ecb0ef5e",
+    "key2_hex": "bfb84582aae8c23ac6801a0a4e94c58a0932c158",
+    "unit_hex": "2723029845c21852",
+    "payload_bytes": 30353,
+    "npc_copies": 2,
+    "has_wssi": true
+  }
+}

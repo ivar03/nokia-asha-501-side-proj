@@ -1,0 +1,8 @@
+# Nokia Asha 501 (RM-902) — grant access to the plugdev group (user is a member)
+# Flash/ROM mode:
+SUBSYSTEM=="usb", ATTR{idVendor}=="0421", ATTR{idProduct}=="0106", GROUP="plugdev", MODE="0660", TAG+="uaccess"
+# ROM child / other revisions of the ROM device, same vendor:
+SUBSYSTEM=="usb", ATTR{idVendor}=="0421", ATTR{idProduct}=="0105", GROUP="plugdev", MODE="0660", TAG+="uaccess"
+# Nokia Suite + Mass Storage modes (convenience):
+SUBSYSTEM=="usb", ATTR{idVendor}=="0421", ATTR{idProduct}=="0683", GROUP="plugdev", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="0421", ATTR{idProduct}=="0684", GROUP="plugdev", MODE="0660", TAG+="uaccess"
